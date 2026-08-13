@@ -1,0 +1,630 @@
+/* ================================
+   FOOTER
+================================ */
+
+.footer {
+  position: relative;
+  width: 100%;
+  min-height: 208px;
+
+  background:
+    linear-gradient(
+      135deg,
+      #075d49 0%,
+      #00654e 45%,
+      #004d3f 100%
+    );
+
+  color: #ffffff;
+
+  border-radius: 0 0 10px 10px;
+
+  overflow: hidden;
+
+  font-family:
+    Arial,
+    Helvetica,
+    sans-serif;
+}
+
+
+/* ================================
+   BACKGROUND LINES
+================================ */
+
+.footer::before {
+  content: "";
+  position: absolute;
+
+  inset: 0;
+
+  pointer-events: none;
+
+  background:
+    linear-gradient(
+      52deg,
+      transparent 0%,
+      transparent 18%,
+      rgba(255, 255, 255, 0.08) 18.1%,
+      transparent 18.3%,
+      transparent 100%
+    ),
+    linear-gradient(
+      125deg,
+      transparent 0%,
+      transparent 42%,
+      rgba(255, 255, 255, 0.06) 42.1%,
+      transparent 42.25%,
+      transparent 100%
+    ),
+    linear-gradient(
+      50deg,
+      transparent 0%,
+      transparent 72%,
+      rgba(255, 255, 255, 0.05) 72.1%,
+      transparent 72.3%,
+      transparent 100%
+    );
+
+  z-index: 0;
+}
+
+
+/* ================================
+   INNER CONTAINER
+================================ */
+
+.footer-inner {
+  position: relative;
+
+  z-index: 2;
+
+  width: 100%;
+  min-height: 208px;
+
+  padding: 48px 95px 45px;
+
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+
+  box-sizing: border-box;
+}
+
+
+/* ================================
+   LEFT SECTION
+================================ */
+
+.footer-left {
+  display: flex;
+  flex-direction: column;
+
+  min-width: 260px;
+}
+
+
+/* OCAS LOGO */
+
+.footer-logo {
+  display: inline-flex;
+  align-items: center;
+
+  width: fit-content;
+
+  color: #ffffff;
+
+  font-size: 40px;
+  line-height: 1;
+
+  font-weight: 700;
+
+  letter-spacing: -2px;
+
+  margin-bottom: 42px;
+}
+
+
+/* COPYRIGHT */
+
+.copyright {
+  margin: 0;
+
+  color: rgba(220, 250, 242, 0.72);
+
+  font-size: 16px;
+  line-height: 1.4;
+
+  font-weight: 400;
+}
+
+
+/* ================================
+   CENTER LINKS
+================================ */
+
+.footer-links {
+  display: flex;
+
+  gap: 105px;
+
+  margin-left: auto;
+  margin-right: 95px;
+}
+
+
+/* EACH COLUMN */
+
+.footer-column {
+  display: flex;
+  flex-direction: column;
+
+  gap: 21px;
+
+  min-width: 90px;
+}
+
+
+/* LINKS */
+
+.footer-column a {
+  color: #ffffff;
+
+  text-decoration: none;
+
+  font-size: 16px;
+  line-height: 1.25;
+
+  font-weight: 600;
+
+  white-space: nowrap;
+
+  transition:
+    opacity 0.2s ease,
+    transform 0.2s ease;
+}
+
+
+.footer-column a:hover {
+  opacity: 0.7;
+
+  transform: translateX(2px);
+}
+
+
+/* ================================
+   RIGHT SECTION
+================================ */
+
+.footer-right {
+  display: flex;
+  flex-direction: column;
+
+  align-items: flex-end;
+
+  min-width: 310px;
+}
+
+
+/* ================================
+   SOCIAL ICONS
+================================ */
+
+.social-links {
+  display: flex;
+
+  align-items: center;
+
+  gap: 10px;
+
+  margin-bottom: 67px;
+}
+
+
+.social-icon {
+  width: 48px;
+  height: 48px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background: #079b7d;
+
+  color: #ffffff;
+
+  border-radius: 11px;
+
+  text-decoration: none;
+
+  font-size: 25px;
+
+  font-weight: 700;
+
+  transition:
+    transform 0.2s ease,
+    background 0.2s ease;
+}
+
+
+.social-icon:hover {
+  transform: translateY(-3px);
+
+  background: #10a98a;
+}
+
+
+/* LINKEDIN */
+
+.social-icon:first-child {
+  font-family: Arial, Helvetica, sans-serif;
+
+  font-size: 25px;
+
+  padding-top: 1px;
+}
+
+
+/* YOUTUBE */
+
+.social-icon.youtube {
+  font-size: 20px;
+}
+
+
+/* TIKTOK */
+
+.social-icon.tiktok {
+  font-size: 27px;
+}
+
+
+/* ================================
+   DESIGNER
+================================ */
+
+.designer {
+  display: flex;
+
+  align-items: center;
+
+  gap: 10px;
+
+  color: rgba(220, 250, 242, 0.75);
+
+  font-size: 16px;
+
+  white-space: nowrap;
+}
+
+
+.peppermint {
+  display: flex;
+
+  align-items: center;
+
+  gap: 8px;
+
+  color: #9ce0d0;
+
+  font-size: 22px;
+
+  font-weight: 500;
+}
+
+
+.peppermint-mark {
+  font-size: 25px;
+
+  color: #9ce0d0;
+
+  transform: rotate(45deg);
+}
+
+
+/* ================================
+   ACCESSIBILITY BUTTON
+================================ */
+
+.accessibility-button {
+  position: absolute;
+
+  z-index: 5;
+
+  right: 16px;
+  bottom: 19px;
+
+  width: 58px;
+  height: 58px;
+
+  border: none;
+
+  border-radius: 50%;
+
+  background: #000000;
+
+  color: #ffffff;
+
+  font-size: 28px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  cursor: pointer;
+
+  box-shadow:
+    0 3px 12px rgba(0, 0, 0, 0.25);
+
+  transition:
+    transform 0.2s ease,
+    background 0.2s ease;
+}
+
+
+.accessibility-button:hover {
+  transform: scale(1.05);
+
+  background: #111111;
+}
+
+
+/* ================================
+   LARGE TABLETS
+================================ */
+
+@media (max-width: 1200px) {
+
+  .footer-inner {
+    padding-left: 55px;
+    padding-right: 80px;
+  }
+
+  .footer-links {
+    gap: 55px;
+
+    margin-right: 45px;
+  }
+
+  .footer-right {
+    min-width: 260px;
+  }
+
+}
+
+
+/* ================================
+   TABLET
+================================ */
+
+@media (max-width: 1000px) {
+
+  .footer {
+    min-height: auto;
+  }
+
+  .footer-inner {
+    min-height: auto;
+
+    padding: 42px 45px;
+
+    flex-wrap: wrap;
+
+    row-gap: 45px;
+  }
+
+
+  .footer-left {
+    width: 40%;
+  }
+
+
+  .footer-links {
+    width: 55%;
+
+    margin: 0;
+
+    justify-content: space-between;
+
+    gap: 30px;
+  }
+
+
+  .footer-right {
+    width: 100%;
+
+    flex-direction: row;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    min-width: 0;
+  }
+
+
+  .social-links {
+    margin-bottom: 0;
+  }
+
+}
+
+
+/* ================================
+   MOBILE
+================================ */
+
+@media (max-width: 700px) {
+
+  .footer {
+    border-radius: 0;
+  }
+
+
+  .footer-inner {
+    padding: 38px 25px 85px;
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: flex-start;
+
+    gap: 38px;
+  }
+
+
+  /* LOGO */
+
+  .footer-left {
+    width: 100%;
+
+    min-width: 0;
+  }
+
+
+  .footer-logo {
+    font-size: 36px;
+
+    margin-bottom: 25px;
+  }
+
+
+  .copyright {
+    font-size: 14px;
+  }
+
+
+  /* LINKS */
+
+  .footer-links {
+    width: 100%;
+
+    display: grid;
+
+    grid-template-columns:
+      repeat(2, minmax(0, 1fr));
+
+    gap: 30px 25px;
+
+    margin: 0;
+  }
+
+
+  .footer-column {
+    gap: 17px;
+
+    min-width: 0;
+  }
+
+
+  .footer-column a {
+    font-size: 14px;
+
+    white-space: normal;
+  }
+
+
+  /* RIGHT */
+
+  .footer-right {
+    width: 100%;
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: flex-start;
+
+    gap: 28px;
+  }
+
+
+  .social-links {
+    margin: 0;
+
+    gap: 8px;
+  }
+
+
+  .social-icon {
+    width: 44px;
+    height: 44px;
+
+    border-radius: 9px;
+
+    font-size: 22px;
+  }
+
+
+  .designer {
+    font-size: 13px;
+
+    flex-wrap: wrap;
+  }
+
+
+  .peppermint {
+    font-size: 19px;
+  }
+
+
+  /* ACCESSIBILITY */
+
+  .accessibility-button {
+    width: 52px;
+    height: 52px;
+
+    right: 15px;
+    bottom: 15px;
+
+    font-size: 24px;
+  }
+
+}
+
+
+/* ================================
+   SMALL MOBILE
+================================ */
+
+@media (max-width: 450px) {
+
+  .footer-inner {
+    padding-left: 20px;
+    padding-right: 20px;
+  }
+
+
+  .footer-links {
+    grid-template-columns: 1fr;
+
+    gap: 25px;
+  }
+
+
+  .footer-column {
+    gap: 13px;
+  }
+
+
+  .footer-column a {
+    font-size: 14px;
+  }
+
+
+  .designer {
+    align-items: flex-start;
+
+    flex-direction: column;
+
+    gap: 7px;
+  }
+
+
+  .social-icon {
+    width: 42px;
+    height: 42px;
+  }
+
+}

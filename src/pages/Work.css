@@ -1,0 +1,2840 @@
+/* =========================================================
+   WORK.CSS
+   OCAS WORK PAGE
+   CLEAN PREMIUM DESIGN
+   NO ANIMATIONS
+   NO STICKY
+   NO GLOW
+   NO SCROLL EFFECTS
+========================================================= */
+
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Manrope:wght@500;600;700;800&display=swap");
+
+
+/* =========================================================
+   ROOT
+========================================================= */
+
+:root {
+  --green: #16a34a;
+  --green-dark: #08783d;
+  --green-deep: #075b30;
+
+  --green-light: #eaf8ef;
+  --green-soft: #f4fbf6;
+  --green-border: #d9eee0;
+
+  --black: #0b1710;
+  --text: #17231b;
+  --muted: #69766e;
+  --muted-light: #8a958f;
+
+  --white: #ffffff;
+  --light: #f7faf8;
+
+  --border: #e3ebe6;
+  --border-light: #edf1ee;
+
+  --shadow: 0 10px 30px rgba(15, 70, 38, 0.06);
+  --shadow-small: 0 5px 18px rgba(15, 70, 38, 0.05);
+
+  --radius-small: 12px;
+  --radius-medium: 20px;
+  --radius-large: 28px;
+}
+
+
+/* =========================================================
+   RESET
+========================================================= */
+
+.work-page {
+  width: 100%;
+  min-height: 100vh;
+
+  margin: 0;
+  padding: 0;
+
+  background: #ffffff;
+  color: var(--text);
+
+  font-family: "Inter", sans-serif;
+
+  overflow-x: hidden;
+}
+
+.work-page *,
+.work-page *::before,
+.work-page *::after {
+  box-sizing: border-box;
+}
+
+.work-page h1,
+.work-page h2,
+.work-page h3,
+.work-page h4,
+.work-page p {
+  margin: 0;
+}
+
+.work-page button {
+  font-family: inherit;
+  cursor: pointer;
+}
+
+
+/* =========================================================
+   HERO
+========================================================= */
+
+.work-hero {
+  position: relative;
+
+  width: 100%;
+
+  min-height: 820px;
+
+  display: flex;
+  align-items: center;
+
+  padding: 140px 6% 110px;
+
+  background: #ffffff;
+
+  overflow: hidden;
+}
+
+.work-hero-container {
+  width: min(1250px, 100%);
+
+  margin: 0 auto;
+
+  display: grid;
+
+  grid-template-columns: 1fr 0.9fr;
+
+  align-items: center;
+
+  gap: 80px;
+}
+
+
+/* =========================================================
+   HERO LEFT
+========================================================= */
+
+.work-hero-left {
+  width: 100%;
+  max-width: 650px;
+}
+
+.work-eyebrow {
+  display: inline-flex;
+
+  align-items: center;
+
+  gap: 9px;
+
+  padding: 8px 14px;
+
+  margin-bottom: 25px;
+
+  border: 1px solid var(--green-border);
+
+  border-radius: 999px;
+
+  background: var(--green-light);
+
+  color: var(--green-dark);
+
+  font-size: 12px;
+
+  font-weight: 700;
+}
+
+.eyebrow-star {
+  color: var(--green);
+
+  font-size: 14px;
+}
+
+.work-hero-title {
+  font-family: "Manrope", sans-serif;
+
+  font-size: clamp(48px, 5.5vw, 76px);
+
+  line-height: 0.98;
+
+  letter-spacing: -0.055em;
+
+  font-weight: 800;
+
+  color: var(--black);
+}
+
+.work-hero-title span {
+  color: var(--green);
+}
+
+.work-hero-description {
+  max-width: 600px;
+
+  margin-top: 28px !important;
+
+  color: var(--muted);
+
+  font-size: 17px;
+
+  line-height: 1.75;
+}
+
+
+/* =========================================================
+   HERO BUTTONS
+========================================================= */
+
+.work-hero-buttons {
+  display: flex;
+
+  align-items: center;
+
+  gap: 12px;
+
+  margin-top: 32px;
+}
+
+.work-start-button,
+.work-demo-button {
+  min-height: 52px;
+
+  padding: 0 24px;
+
+  border-radius: 12px;
+
+  font-size: 13px;
+
+  font-weight: 700;
+
+  transition: none;
+}
+
+.work-start-button {
+  border: 1px solid var(--green);
+
+  background: var(--green);
+
+  color: #ffffff;
+}
+
+.work-demo-button {
+  border: 1px solid var(--border);
+
+  background: #ffffff;
+
+  color: var(--green-dark);
+}
+
+
+/* =========================================================
+   HERO RIGHT
+========================================================= */
+
+.work-hero-right {
+  width: 100%;
+
+  display: flex;
+
+  justify-content: center;
+}
+
+.hero-ai-card {
+  width: min(500px, 100%);
+
+  padding: 26px;
+
+  border: 1px solid var(--border);
+
+  border-radius: 24px;
+
+  background: #ffffff;
+
+  box-shadow: var(--shadow);
+
+  transform: none !important;
+
+  animation: none !important;
+}
+
+.hero-card-header {
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 5px;
+
+  padding-bottom: 20px;
+}
+
+.hero-card-header strong {
+  color: var(--black);
+
+  font-family: "Manrope", sans-serif;
+
+  font-size: 19px;
+
+  font-weight: 700;
+}
+
+.hero-card-header span {
+  color: var(--muted);
+
+  font-size: 12px;
+}
+
+
+/* =========================================================
+   HERO CARD ROWS
+========================================================= */
+
+.hero-card-list {
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 9px;
+}
+
+.hero-ai-row {
+  display: grid;
+
+  grid-template-columns: 40px 1fr 25px;
+
+  align-items: center;
+
+  gap: 11px;
+
+  padding: 11px;
+
+  border: 1px solid var(--border);
+
+  border-radius: 13px;
+
+  background: #ffffff;
+
+  opacity: 1 !important;
+
+  transform: none !important;
+
+  animation: none !important;
+}
+
+.hero-row-icon {
+  width: 40px;
+  height: 40px;
+
+  display: grid;
+
+  place-items: center;
+
+  border-radius: 11px;
+
+  background: var(--green-light);
+
+  color: var(--green-dark);
+
+  font-size: 17px;
+}
+
+.hero-row-text {
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 3px;
+}
+
+.hero-row-text strong {
+  color: var(--text);
+
+  font-size: 12px;
+}
+
+.hero-row-text span {
+  color: var(--muted);
+
+  font-size: 10px;
+}
+
+.hero-row-check {
+  color: var(--green);
+
+  font-size: 13px;
+
+  font-weight: 800;
+}
+
+.hero-row-hide,
+.hero-row-show {
+  opacity: 1 !important;
+
+  transform: none !important;
+
+  animation: none !important;
+}
+
+
+/* =========================================================
+   HERO APPROVE
+========================================================= */
+
+.hero-approve-button {
+  width: 100%;
+
+  margin-top: 14px;
+
+  padding: 13px;
+
+  border: 0;
+
+  border-radius: 11px;
+
+  background: var(--green);
+
+  color: #ffffff;
+
+  font-size: 12px;
+
+  font-weight: 700;
+}
+
+.hero-card-footer {
+  display: flex;
+
+  flex-direction: column;
+
+  align-items: center;
+
+  padding-top: 16px;
+
+  color: var(--muted);
+
+  font-size: 11px;
+}
+
+.hero-card-footer strong {
+  color: var(--green-dark);
+}
+
+.hero-card-footer small {
+  margin-top: 3px;
+
+  color: var(--muted-light);
+}
+
+
+/* =========================================================
+   HERO DECORATIONS REMOVE
+========================================================= */
+
+.work-bg-line,
+.work-circle {
+  display: none !important;
+}
+
+
+/* =========================================================
+   AI AGENTS SECTION
+========================================================= */
+
+.work-agents-section {
+  position: relative;
+
+  width: 100%;
+
+  padding: 130px 6%;
+
+  background: var(--light);
+
+  overflow: hidden;
+}
+
+.agents-container {
+  width: min(1150px, 100%);
+
+  margin: 0 auto;
+
+  display: grid;
+
+  grid-template-columns: 1fr 1fr;
+
+  gap: 80px;
+
+  align-items: center;
+}
+
+.agents-label {
+  display: inline-flex;
+
+  align-items: center;
+
+  gap: 8px;
+
+  margin-bottom: 25px;
+
+  color: var(--green-dark);
+
+  font-size: 12px;
+
+  font-weight: 700;
+}
+
+.agents-symbol {
+  color: var(--green);
+}
+
+.agents-title-area h2 {
+  font-family: "Manrope", sans-serif;
+
+  font-size: clamp(44px, 5vw, 68px);
+
+  line-height: 0.98;
+
+  letter-spacing: -0.055em;
+
+  color: var(--black);
+}
+
+.agents-text-area {
+  width: 100%;
+
+  max-width: 520px;
+}
+
+.agents-intro {
+  color: var(--text);
+
+  font-family: "Manrope", sans-serif;
+
+  font-size: 22px;
+
+  line-height: 1.4;
+
+  opacity: 1 !important;
+
+  transform: none !important;
+
+  animation: none !important;
+}
+
+.agents-description {
+  margin-top: 22px !important;
+
+  color: var(--muted);
+
+  font-size: 16px;
+
+  line-height: 1.8;
+
+  opacity: 1 !important;
+
+  transform: none !important;
+
+  animation: none !important;
+}
+
+.agents-show {
+  opacity: 1 !important;
+
+  transform: none !important;
+}
+
+.agents-decoration {
+  display: none !important;
+}
+
+
+/* =========================================================
+   PREMIUM WORKFLOW SECTION
+   SIX CARDS ONE BELOW ANOTHER
+========================================================= */
+
+.premium-workflow {
+  position: relative;
+
+  width: 100%;
+
+  height: auto !important;
+
+  min-height: auto !important;
+
+  padding: 130px 6%;
+
+  background: #ffffff;
+
+  overflow: visible !important;
+}
+
+.premium-workflow-sticky {
+  position: relative !important;
+
+  top: auto !important;
+
+  width: 100%;
+
+  height: auto !important;
+
+  min-height: auto !important;
+
+  display: block;
+
+  padding: 0 !important;
+
+  background: #ffffff !important;
+
+  overflow: visible !important;
+}
+
+.premium-workflow-sticky::before {
+  display: none !important;
+}
+
+.premium-workflow-glow {
+  display: none !important;
+}
+
+
+/* =========================================================
+   WORKFLOW CONTAINER
+========================================================= */
+
+.premium-workflow-container {
+  width: min(1200px, 100%);
+
+  margin: 0 auto;
+
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 45px;
+}
+
+
+/*
+   Supports old JSX too
+*/
+
+.premium-workflow-grid {
+  width: min(1200px, 100%);
+
+  margin: 0 auto;
+
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 45px;
+}
+
+
+/* =========================================================
+   REMOVE OLD RAIL
+========================================================= */
+
+.premium-workflow-rail {
+  display: none !important;
+}
+
+
+/* =========================================================
+   STAGE CARD
+========================================================= */
+
+.premium-stage-card {
+  width: 100%;
+
+  padding: 42px;
+
+  border: 1px solid var(--border);
+
+  border-radius: 26px;
+
+  background: #ffffff;
+
+  box-shadow: var(--shadow);
+
+  opacity: 1 !important;
+
+  transform: none !important;
+
+  animation: none !important;
+
+  transition: none !important;
+}
+
+
+/* =========================================================
+   STAGE CARD TOP
+========================================================= */
+
+.premium-card-topline {
+  display: flex;
+
+  align-items: center;
+
+  justify-content: space-between;
+
+  padding-bottom: 20px;
+
+  margin-bottom: 30px;
+
+  border-bottom: 1px solid var(--border-light);
+
+  color: var(--green-dark);
+
+  font-size: 11px;
+
+  font-weight: 800;
+
+  letter-spacing: 0.12em;
+}
+
+.premium-stage-number {
+  color: var(--muted-light);
+
+  letter-spacing: 0.05em;
+}
+
+.premium-live-pill {
+  display: inline-flex;
+
+  align-items: center;
+
+  gap: 6px;
+
+  padding: 5px 9px;
+
+  border: 1px solid var(--green-border);
+
+  border-radius: 999px;
+
+  background: var(--green-light);
+
+  color: var(--green-dark);
+}
+
+.premium-live-pill i {
+  width: 6px;
+  height: 6px;
+
+  border-radius: 50%;
+
+  background: var(--green);
+
+  animation: none !important;
+}
+
+
+/* =========================================================
+   STAGE CONTENT
+========================================================= */
+
+.premium-stage-content {
+  display: grid;
+
+  grid-template-columns: 1fr 1fr;
+
+  gap: 60px;
+
+  align-items: center;
+}
+
+
+/* =========================================================
+   OLD JSX SUPPORT
+========================================================= */
+
+.premium-stage-card-wrap {
+  width: 100%;
+}
+
+.premium-stage-card-wrap .premium-stage-card {
+  width: 100%;
+}
+
+
+/* =========================================================
+   CARD PREVIEW
+========================================================= */
+
+.premium-stage-preview {
+  width: 100%;
+}
+
+.premium-card-window {
+  width: 100%;
+
+  padding: 22px;
+
+  border: 1px solid var(--border);
+
+  border-radius: 18px;
+
+  background: var(--light);
+
+  box-shadow: none;
+
+  backdrop-filter: none;
+
+  transition: none !important;
+}
+
+
+/* =========================================================
+   WINDOW BAR
+========================================================= */
+
+.premium-window-bar {
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 11px;
+
+  padding-bottom: 15px;
+
+  margin-bottom: 15px;
+
+  border-bottom: 1px solid var(--border);
+}
+
+.premium-window-dots {
+  display: flex;
+
+  gap: 5px;
+}
+
+.premium-window-dots span {
+  width: 7px;
+  height: 7px;
+
+  display: block;
+
+  border-radius: 50%;
+
+  background: #b8c5bd;
+}
+
+.premium-window-bar > span {
+  width: 7px;
+  height: 7px;
+
+  display: inline-block;
+
+  border-radius: 50%;
+
+  background: #b8c5bd;
+}
+
+.premium-window-bar strong {
+  color: var(--text);
+
+  font-size: 13px;
+}
+
+
+/* =========================================================
+   CARD ROWS
+========================================================= */
+
+.premium-card-rows {
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 8px;
+}
+
+.premium-card-row {
+  display: grid;
+
+  grid-template-columns: 38px 1fr 20px;
+
+  align-items: center;
+
+  gap: 10px;
+
+  padding: 10px;
+
+  border: 1px solid var(--border);
+
+  border-radius: 12px;
+
+  background: #ffffff;
+
+  transform: none !important;
+
+  transition: none !important;
+}
+
+.premium-card-row:hover {
+  transform: none !important;
+
+  background: #ffffff;
+}
+
+.premium-row-icon {
+  width: 38px;
+  height: 38px;
+
+  display: grid;
+
+  place-items: center;
+
+  border-radius: 10px;
+
+  background: var(--green-light);
+
+  color: var(--green-dark);
+
+  font-size: 13px;
+}
+
+.premium-row-copy {
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 3px;
+}
+
+.premium-row-copy strong {
+  color: var(--text);
+
+  font-size: 11px;
+}
+
+.premium-row-copy span {
+  color: var(--muted);
+
+  font-size: 9px;
+}
+
+.premium-row-check {
+  color: var(--green);
+
+  font-size: 12px;
+
+  font-weight: 800;
+}
+
+
+/* =========================================================
+   APPROVE BUTTON
+========================================================= */
+
+.premium-approve {
+  width: 100%;
+
+  margin-top: 12px;
+
+  padding: 12px;
+
+  border: 0;
+
+  border-radius: 10px;
+
+  background: var(--green);
+
+  color: #ffffff;
+
+  font-size: 11px;
+
+  font-weight: 700;
+
+  transition: none !important;
+}
+
+.premium-approve:hover {
+  transform: none !important;
+
+  background: var(--green);
+}
+
+.premium-approve span {
+  float: right;
+}
+
+
+/* =========================================================
+   QUOTE
+========================================================= */
+
+.premium-quote {
+  margin-top: 16px !important;
+
+  color: var(--muted);
+
+  font-size: 12px;
+
+  line-height: 1.7;
+
+  font-style: italic;
+}
+
+
+/* =========================================================
+   PIPELINE
+========================================================= */
+
+.premium-pipeline-summary {
+  display: flex;
+
+  align-items: center;
+
+  gap: 14px;
+
+  padding: 13px;
+
+  margin-bottom: 10px;
+
+  border-radius: 12px;
+
+  background: var(--green-light);
+}
+
+.premium-pipeline-total {
+  color: var(--green-dark);
+
+  font-family: "Manrope", sans-serif;
+
+  font-size: 26px;
+
+  font-weight: 800;
+}
+
+.premium-pipeline-summary div:last-child {
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 3px;
+}
+
+.premium-pipeline-summary strong {
+  color: var(--text);
+
+  font-size: 10px;
+}
+
+.premium-pipeline-summary span {
+  color: var(--green);
+
+  font-size: 8px;
+}
+
+
+/* =========================================================
+   WAVEFORM
+========================================================= */
+
+.premium-waveform {
+  height: 45px;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  gap: 3px;
+
+  margin-bottom: 12px;
+}
+
+.premium-waveform span {
+  width: 3px;
+
+  border-radius: 5px;
+
+  background: var(--green);
+
+  animation: none !important;
+}
+
+
+/* =========================================================
+   STAGE COPY
+========================================================= */
+
+.premium-stage-copy {
+  width: 100%;
+
+  max-width: 500px;
+}
+
+.premium-copy-kicker {
+  margin-bottom: 14px;
+
+  color: var(--green);
+
+  font-size: 10px;
+
+  font-weight: 800;
+
+  letter-spacing: 0.13em;
+}
+
+.premium-stage-copy h2 {
+  margin: 0;
+
+  color: var(--black);
+
+  font-family: "Manrope", sans-serif;
+
+  font-size: clamp(42px, 5vw, 62px);
+
+  line-height: 0.98;
+
+  letter-spacing: -0.055em;
+}
+
+.premium-copy-description {
+  margin-top: 22px !important;
+
+  color: var(--muted);
+
+  font-size: 14px;
+
+  line-height: 1.75;
+}
+
+
+/* =========================================================
+   FEATURES
+========================================================= */
+
+.premium-feature-list {
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 17px;
+
+  margin-top: 30px;
+}
+
+.premium-feature {
+  display: grid;
+
+  grid-template-columns: 32px 1fr;
+
+  gap: 10px;
+
+  padding-bottom: 16px;
+
+  border-bottom: 1px solid var(--border-light);
+}
+
+.premium-feature-number {
+  color: var(--green);
+
+  font-size: 10px;
+
+  font-weight: 800;
+}
+
+.premium-feature h3 {
+  margin: 0;
+
+  color: var(--text);
+
+  font-size: 12px;
+
+  font-weight: 700;
+}
+
+.premium-feature p {
+  margin-top: 5px !important;
+
+  color: var(--muted);
+
+  font-size: 10px;
+
+  line-height: 1.65;
+}
+
+
+/* =========================================================
+   OLD STAGE PROGRESS REMOVE
+========================================================= */
+
+.premium-stage-progress {
+  display: none !important;
+}
+
+
+/* =========================================================
+   REP SECTION
+========================================================= */
+
+.work-rep-section {
+  position: relative;
+
+  width: 100%;
+
+  padding: 130px 6%;
+
+  background: var(--light);
+
+  overflow: hidden;
+}
+
+.rep-section-inner {
+  width: min(1150px, 100%);
+
+  margin: 0 auto;
+
+  display: grid;
+
+  grid-template-columns: 0.85fr 1.15fr;
+
+  gap: 80px;
+
+  align-items: center;
+}
+
+.rep-heading {
+  width: 100%;
+}
+
+.rep-eyebrow {
+  display: inline-flex;
+
+  align-items: center;
+
+  gap: 8px;
+
+  margin-bottom: 22px;
+
+  color: var(--green-dark);
+
+  font-size: 12px;
+
+  font-weight: 700;
+}
+
+.rep-eyebrow-icon {
+  color: var(--green);
+}
+
+.rep-heading h2 {
+  font-family: "Manrope", sans-serif;
+
+  font-size: clamp(44px, 5vw, 68px);
+
+  line-height: 0.98;
+
+  letter-spacing: -0.055em;
+
+  color: var(--black);
+}
+
+.rep-heading h2 span {
+  color: var(--green);
+}
+
+.rep-heading > p {
+  margin-top: 22px !important;
+
+  color: var(--muted);
+
+  font-size: 15px;
+
+  line-height: 1.75;
+}
+
+
+/* =========================================================
+   REP CARDS
+========================================================= */
+
+.rep-orbit-stage {
+  position: relative;
+
+  min-height: 350px;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+}
+
+.rep-orbit-line {
+  display: none !important;
+}
+
+.rep-cards-track {
+  position: relative;
+
+  width: min(370px, 100%);
+
+  min-height: 240px;
+}
+
+.rep-card {
+  position: absolute;
+
+  inset: 0;
+
+  padding: 30px;
+
+  border: 1px solid var(--border);
+
+  border-radius: 22px;
+
+  background: #ffffff;
+
+  box-shadow: var(--shadow);
+
+  opacity: 0;
+
+  transform: none !important;
+
+  transition: none !important;
+
+  animation: none !important;
+}
+
+.rep-card-active {
+  opacity: 1;
+
+  transform: none !important;
+
+  pointer-events: auto;
+}
+
+.rep-card-icon {
+  width: 50px;
+  height: 50px;
+
+  display: grid;
+
+  place-items: center;
+
+  margin-bottom: 20px;
+
+  border-radius: 13px;
+
+  background: var(--green-light);
+
+  color: var(--green-dark);
+
+  font-size: 20px;
+}
+
+.rep-card h3 {
+  font-family: "Manrope", sans-serif;
+
+  font-size: 19px;
+
+  color: var(--black);
+}
+
+.rep-card p {
+  margin-top: 10px !important;
+
+  color: var(--muted);
+
+  font-size: 12px;
+
+  line-height: 1.7;
+}
+
+.rep-dots {
+  position: absolute;
+
+  bottom: 0;
+
+  display: flex;
+
+  gap: 6px;
+}
+
+.rep-dots button {
+  width: 7px;
+  height: 7px;
+
+  padding: 0;
+
+  border: 0;
+
+  border-radius: 50%;
+
+  background: #cbdcd1;
+}
+
+.rep-dots button.active {
+  width: 20px;
+
+  border-radius: 999px;
+
+  background: var(--green);
+}
+
+
+/* =========================================================
+   STACK SECTION
+========================================================= */
+
+.work-stack-section {
+  position: relative;
+
+  width: 100%;
+
+  padding: 140px 6%;
+
+  background: #ffffff;
+
+  overflow: hidden;
+}
+
+.stack-content {
+  width: min(1150px, 100%);
+
+  margin: 0 auto;
+
+  display: grid;
+
+  grid-template-columns: 0.9fr 1.1fr;
+
+  gap: 70px;
+
+  align-items: center;
+}
+
+.stack-copy {
+  width: 100%;
+}
+
+.stack-eyebrow {
+  display: inline-flex;
+
+  align-items: center;
+
+  gap: 8px;
+
+  margin-bottom: 22px;
+
+  color: var(--green-dark);
+
+  font-size: 12px;
+
+  font-weight: 700;
+}
+
+.stack-copy h2 {
+  font-family: "Manrope", sans-serif;
+
+  font-size: clamp(44px, 5vw, 68px);
+
+  line-height: 0.98;
+
+  letter-spacing: -0.055em;
+
+  color: var(--black);
+}
+
+.stack-copy h2 span {
+  color: var(--green);
+}
+
+.stack-copy > p {
+  margin-top: 22px !important;
+
+  color: var(--muted);
+
+  font-size: 15px;
+
+  line-height: 1.8;
+}
+
+.stack-points {
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 13px;
+
+  margin-top: 27px;
+}
+
+.stack-point {
+  display: flex;
+
+  align-items: flex-start;
+
+  gap: 10px;
+}
+
+.stack-point > span {
+  width: 22px;
+  height: 22px;
+
+  flex-shrink: 0;
+
+  display: grid;
+
+  place-items: center;
+
+  border-radius: 50%;
+
+  background: var(--green-light);
+
+  color: var(--green-dark);
+
+  font-size: 10px;
+
+  font-weight: 800;
+}
+
+.stack-point p {
+  color: var(--muted);
+
+  font-size: 12px;
+
+  line-height: 1.6;
+}
+
+
+/* =========================================================
+   STACK NETWORK
+========================================================= */
+
+.stack-network {
+  position: relative;
+
+  width: min(500px, 100%);
+
+  aspect-ratio: 1;
+
+  margin: 0 auto;
+}
+
+.stack-network-ring {
+  position: absolute;
+
+  inset: 14%;
+
+  border: 1px solid var(--green-border);
+
+  border-radius: 50%;
+
+  animation: none !important;
+}
+
+.stack-center-logo {
+  position: absolute;
+
+  left: 50%;
+  top: 50%;
+
+  transform: translate(-50%, -50%);
+
+  width: 90px;
+  height: 90px;
+
+  display: grid;
+
+  place-items: center;
+
+  border-radius: 24px;
+
+  background: var(--green);
+
+  color: #ffffff;
+
+  font-size: 30px;
+}
+
+.stack-node {
+  position: absolute;
+
+  width: 50px;
+  height: 50px;
+
+  display: grid;
+
+  place-items: center;
+
+  border: 1px solid var(--border);
+
+  border-radius: 13px;
+
+  background: #ffffff;
+
+  color: var(--green-dark);
+
+  box-shadow: var(--shadow-small);
+
+  font-size: 15px;
+
+  font-weight: 700;
+
+  transform: none;
+}
+
+.stack-node-mail {
+  left: 50%;
+  top: 2%;
+
+  transform: translateX(-50%);
+}
+
+.stack-node-slack {
+  right: 9%;
+  top: 17%;
+}
+
+.stack-node-db {
+  right: 0;
+  top: 48%;
+}
+
+.stack-node-phone {
+  right: 9%;
+  bottom: 16%;
+}
+
+.stack-node-chat {
+  left: 50%;
+  bottom: 2%;
+
+  transform: translateX(-50%);
+}
+
+.stack-node-data {
+  left: 9%;
+  bottom: 16%;
+}
+
+.stack-node-notion {
+  left: 0;
+  top: 48%;
+}
+
+.stack-node-linkedin {
+  left: 9%;
+  top: 17%;
+}
+
+.stack-connector {
+  display: none !important;
+}
+
+.stack-bg-line {
+  display: none !important;
+}
+
+
+/* =========================================================
+   FAQ
+========================================================= */
+
+.work-faq-section {
+  width: 100%;
+
+  padding: 130px 6% 150px;
+
+  background: var(--light);
+}
+
+.faq-layout {
+  width: min(1100px, 100%);
+
+  margin: 0 auto;
+
+  display: grid;
+
+  grid-template-columns: 0.65fr 1.35fr;
+
+  gap: 90px;
+
+  align-items: start;
+}
+
+.faq-heading h2 {
+  font-family: "Manrope", sans-serif;
+
+  font-size: clamp(50px, 6vw, 76px);
+
+  line-height: 0.95;
+
+  letter-spacing: -0.06em;
+
+  color: var(--black);
+}
+
+.faq-heading p {
+  margin-top: 15px !important;
+
+  color: var(--muted);
+
+  font-size: 13px;
+}
+
+.faq-list {
+  width: 100%;
+
+  border-top: 1px solid var(--border);
+}
+
+.faq-item {
+  border-bottom: 1px solid var(--border);
+}
+
+.faq-question {
+  width: 100%;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: space-between;
+
+  gap: 20px;
+
+  padding: 22px 0;
+
+  border: 0;
+
+  background: transparent;
+
+  color: var(--text);
+
+  text-align: left;
+
+  font-size: 14px;
+
+  font-weight: 700;
+}
+
+.faq-plus {
+  width: 32px;
+  height: 32px;
+
+  flex-shrink: 0;
+
+  display: grid;
+
+  place-items: center;
+
+  border: 1px solid var(--green-border);
+
+  border-radius: 50%;
+
+  background: #ffffff;
+
+  color: var(--green-dark);
+
+  font-size: 18px;
+}
+
+.faq-answer-wrap {
+  display: grid;
+
+  grid-template-rows: 0fr;
+
+  transition: none !important;
+}
+
+.faq-open .faq-answer-wrap {
+  grid-template-rows: 1fr;
+}
+
+.faq-answer {
+  overflow: hidden;
+
+  color: var(--muted);
+
+  font-size: 13px;
+
+  line-height: 1.75;
+}
+
+.faq-open .faq-answer {
+  padding-bottom: 22px;
+}
+
+
+/* =========================================================
+   FORCE NO MOTION
+========================================================= */
+
+.work-page .premium-stage-card,
+.work-page .premium-card-row,
+.work-page .premium-approve,
+.work-page .hero-ai-row,
+.work-page .hero-ai-card,
+.work-page .rep-card,
+.work-page .stack-node,
+.work-page .stack-network-ring,
+.work-page .agents-intro,
+.work-page .agents-description,
+.work-page .premium-waveform span {
+  animation: none !important;
+
+  transition: none !important;
+}
+
+.work-page .premium-stage-card {
+  opacity: 1 !important;
+
+  transform: none !important;
+}
+
+.work-page .hero-ai-row {
+  opacity: 1 !important;
+
+  transform: none !important;
+}
+
+.work-page .agents-intro,
+.work-page .agents-description {
+  opacity: 1 !important;
+
+  transform: none !important;
+}
+
+
+/* =========================================================
+   RESPONSIVE — 1100px
+========================================================= */
+
+@media (max-width: 1100px) {
+
+  .work-hero-container {
+    gap: 55px;
+  }
+
+  .premium-stage-content {
+    gap: 40px;
+  }
+
+  .rep-section-inner {
+    gap: 55px;
+  }
+
+  .stack-content {
+    gap: 50px;
+  }
+
+  .faq-layout {
+    gap: 55px;
+  }
+}
+
+
+/* =========================================================
+   RESPONSIVE — 1024px
+========================================================= */
+
+@media (max-width: 1024px) {
+
+  .work-hero {
+    min-height: auto;
+
+    padding-top: 120px;
+  }
+
+  .work-hero-container {
+    grid-template-columns: 1fr;
+
+    max-width: 760px;
+
+    gap: 60px;
+  }
+
+  .work-hero-left {
+    max-width: 100%;
+
+    text-align: center;
+  }
+
+  .work-eyebrow {
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .work-hero-description {
+    margin-left: auto !important;
+
+    margin-right: auto !important;
+  }
+
+  .work-hero-buttons {
+    justify-content: center;
+  }
+
+  .agents-container {
+    grid-template-columns: 1fr;
+
+    max-width: 750px;
+
+    gap: 45px;
+  }
+
+  .agents-text-area {
+    max-width: 100%;
+  }
+
+  .premium-stage-content {
+    grid-template-columns: 1fr;
+
+    gap: 35px;
+  }
+
+  .premium-stage-copy {
+    max-width: 700px;
+  }
+
+  .rep-section-inner {
+    grid-template-columns: 1fr;
+
+    max-width: 750px;
+  }
+
+  .rep-heading {
+    text-align: center;
+  }
+
+  .rep-heading > p {
+    max-width: 600px;
+
+    margin-left: auto !important;
+
+    margin-right: auto !important;
+  }
+
+  .stack-content {
+    grid-template-columns: 1fr;
+
+    max-width: 750px;
+  }
+
+  .stack-copy {
+    text-align: center;
+  }
+
+  .stack-copy > p {
+    max-width: 650px;
+
+    margin-left: auto !important;
+
+    margin-right: auto !important;
+  }
+
+  .stack-points {
+    max-width: 600px;
+
+    margin-left: auto;
+
+    margin-right: auto;
+
+    text-align: left;
+  }
+
+  .faq-layout {
+    grid-template-columns: 1fr;
+
+    max-width: 800px;
+
+    gap: 50px;
+  }
+}
+
+
+/* =========================================================
+   RESPONSIVE — 768px
+========================================================= */
+
+@media (max-width: 768px) {
+
+  .work-hero {
+    padding: 100px 20px 80px;
+  }
+
+  .work-hero-title {
+    font-size: clamp(42px, 11vw, 58px);
+  }
+
+  .work-hero-description {
+    font-size: 14px;
+
+    line-height: 1.7;
+  }
+
+  .work-hero-buttons {
+    flex-direction: column;
+
+    width: 100%;
+  }
+
+  .work-start-button,
+  .work-demo-button {
+    width: 100%;
+  }
+
+  .hero-ai-card {
+    padding: 20px;
+
+    border-radius: 20px;
+  }
+
+  .work-agents-section {
+    padding: 90px 20px;
+  }
+
+  .agents-title-area h2 {
+    font-size: clamp(42px, 11vw, 58px);
+  }
+
+  .agents-intro {
+    font-size: 19px;
+  }
+
+  .agents-description {
+    font-size: 14px;
+  }
+
+  .premium-workflow {
+    padding: 90px 20px;
+  }
+
+  .premium-workflow-container,
+  .premium-workflow-grid {
+    gap: 35px;
+  }
+
+  .premium-stage-card {
+    padding: 25px;
+
+    border-radius: 20px;
+  }
+
+  .premium-stage-content {
+    gap: 28px;
+  }
+
+  .premium-stage-copy h2 {
+    font-size: clamp(40px, 10vw, 54px);
+  }
+
+  .premium-card-window {
+    padding: 17px;
+  }
+
+  .work-rep-section {
+    padding: 90px 20px;
+  }
+
+  .rep-heading h2 {
+    font-size: clamp(42px, 11vw, 58px);
+  }
+
+  .work-stack-section {
+    padding: 100px 20px;
+  }
+
+  .stack-copy h2 {
+    font-size: clamp(42px, 11vw, 58px);
+  }
+
+  .work-faq-section {
+    padding: 90px 20px 110px;
+  }
+}
+
+
+/* =========================================================
+   RESPONSIVE — 600px
+========================================================= */
+
+@media (max-width: 600px) {
+
+  .work-hero {
+    padding: 85px 16px 70px;
+  }
+
+  .work-eyebrow,
+  .agents-label,
+  .rep-eyebrow,
+  .stack-eyebrow {
+    font-size: 10px;
+  }
+
+  .work-hero-title {
+    font-size: 41px;
+  }
+
+  .work-hero-description {
+    font-size: 13px;
+  }
+
+  .hero-ai-card {
+    padding: 15px;
+  }
+
+  .hero-ai-row {
+    grid-template-columns: 32px 1fr 20px;
+
+    gap: 8px;
+
+    padding: 9px;
+  }
+
+  .hero-row-icon {
+    width: 32px;
+    height: 32px;
+
+    font-size: 13px;
+  }
+
+  .hero-row-text strong {
+    font-size: 10px;
+  }
+
+  .hero-row-text span {
+    font-size: 8px;
+  }
+
+  .hero-row-check {
+    font-size: 11px;
+  }
+
+
+  /* AGENTS */
+
+  .work-agents-section {
+    padding: 75px 16px;
+  }
+
+  .agents-title-area h2 {
+    font-size: 40px;
+  }
+
+  .agents-intro {
+    font-size: 18px;
+  }
+
+
+  /* WORKFLOW */
+
+  .premium-workflow {
+    padding: 70px 16px;
+  }
+
+  .premium-workflow-container,
+  .premium-workflow-grid {
+    gap: 28px;
+  }
+
+  .premium-stage-card {
+    padding: 20px;
+
+    border-radius: 18px;
+  }
+
+  .premium-card-topline {
+    padding-bottom: 16px;
+
+    margin-bottom: 20px;
+
+    font-size: 9px;
+  }
+
+  .premium-stage-content {
+    gap: 25px;
+  }
+
+  .premium-card-window {
+    padding: 13px;
+
+    border-radius: 15px;
+  }
+
+  .premium-card-row {
+    grid-template-columns: 31px 1fr 18px;
+
+    gap: 7px;
+
+    padding: 8px;
+  }
+
+  .premium-row-icon {
+    width: 31px;
+    height: 31px;
+  }
+
+  .premium-row-copy strong {
+    font-size: 9px;
+  }
+
+  .premium-row-copy span {
+    font-size: 8px;
+  }
+
+  .premium-stage-copy h2 {
+    font-size: 38px;
+  }
+
+  .premium-copy-description {
+    font-size: 12px;
+  }
+
+  .premium-feature-list {
+    gap: 14px;
+
+    margin-top: 23px;
+  }
+
+  .premium-feature h3 {
+    font-size: 11px;
+  }
+
+  .premium-feature p {
+    font-size: 9px;
+  }
+
+  .premium-quote {
+    font-size: 11px;
+  }
+
+
+  /* REP */
+
+  .work-rep-section {
+    padding: 75px 16px;
+  }
+
+  .rep-heading h2 {
+    font-size: 40px;
+  }
+
+  .rep-heading > p {
+    font-size: 13px;
+  }
+
+  .rep-orbit-stage {
+    min-height: 320px;
+  }
+
+  .rep-cards-track {
+    width: 100%;
+  }
+
+  .rep-card {
+    padding: 22px;
+  }
+
+  .rep-card h3 {
+    font-size: 17px;
+  }
+
+
+  /* STACK */
+
+  .work-stack-section {
+    padding: 80px 16px;
+  }
+
+  .stack-copy h2 {
+    font-size: 38px;
+  }
+
+  .stack-copy > p {
+    font-size: 13px;
+  }
+
+  .stack-network {
+    width: 340px;
+  }
+
+  .stack-center-logo {
+    width: 72px;
+    height: 72px;
+
+    border-radius: 20px;
+  }
+
+  .stack-node {
+    width: 40px;
+    height: 40px;
+
+    border-radius: 11px;
+
+    font-size: 12px;
+  }
+
+
+  /* FAQ */
+
+  .work-faq-section {
+    padding: 75px 16px 90px;
+  }
+
+  .faq-heading h2 {
+    font-size: 52px;
+  }
+
+  .faq-heading p {
+    font-size: 12px;
+  }
+
+  .faq-question {
+    padding: 19px 0;
+
+    font-size: 12px;
+
+    line-height: 1.5;
+  }
+
+  .faq-plus {
+    width: 29px;
+    height: 29px;
+
+    font-size: 16px;
+  }
+
+  .faq-answer {
+    font-size: 11px;
+  }
+}
+
+
+/* =========================================================
+   RESPONSIVE — 400px
+========================================================= */
+
+@media (max-width: 400px) {
+
+  .work-hero {
+    padding-left: 12px;
+    padding-right: 12px;
+  }
+
+  .work-hero-title {
+    font-size: 36px;
+  }
+
+  .hero-ai-card {
+    padding: 12px;
+  }
+
+  .work-agents-section {
+    padding-left: 12px;
+    padding-right: 12px;
+  }
+
+  .premium-workflow {
+    padding: 60px 12px;
+  }
+
+  .premium-stage-card {
+    padding: 16px;
+  }
+
+  .premium-stage-copy h2 {
+    font-size: 35px;
+  }
+
+  .premium-card-window {
+    padding: 10px;
+  }
+
+  .premium-card-row {
+    grid-template-columns: 29px 1fr 16px;
+
+    gap: 6px;
+  }
+
+  .premium-row-icon {
+    width: 29px;
+    height: 29px;
+  }
+
+  .premium-row-copy strong {
+    font-size: 8px;
+  }
+
+  .premium-row-copy span {
+    font-size: 7px;
+  }
+
+  .rep-heading h2 {
+    font-size: 36px;
+  }
+
+  .stack-copy h2 {
+    font-size: 36px;
+  }
+
+  .stack-network {
+    width: 290px;
+  }
+
+  .stack-node {
+    width: 36px;
+    height: 36px;
+
+    font-size: 10px;
+  }
+
+  .faq-heading h2 {
+    font-size: 46px;
+  }
+}
+
+
+/* =========================================================
+   FINAL MOTION RESET
+========================================================= */
+
+.work-page *,
+.work-page *::before,
+.work-page *::after {
+  animation: none !important;
+
+  transition: none !important;
+}
+
+.work-page .premium-stage-card,
+.work-page .premium-card-row,
+.work-page .premium-approve,
+.work-page .hero-ai-row,
+.work-page .hero-ai-card,
+.work-page .rep-card,
+.work-page .stack-node,
+.work-page .stack-network-ring,
+.work-page .agents-intro,
+.work-page .agents-description,
+.work-page .premium-waveform span {
+  animation: none !important;
+
+  transition: none !important;
+}
+
+.work-page .premium-stage-card,
+.work-page .hero-ai-row,
+.work-page .agents-intro,
+.work-page .agents-description {
+  opacity: 1 !important;
+
+  transform: none !important;
+}
+/* =========================================================
+   WHITE + GREEN GRADIENT ONLY
+========================================================= */
+
+.premium-workflow {
+  background:
+    linear-gradient(
+      180deg,
+      #ffffff 0%,
+      #f8fdf9 35%,
+      #effaf3 65%,
+      #ffffff 100%
+    ) !important;
+}
+
+.premium-workflow-sticky {
+  background:
+    linear-gradient(
+      180deg,
+      #ffffff 0%,
+      #f8fdf9 50%,
+      #ffffff 100%
+    ) !important;
+}
+
+.premium-workflow-container,
+.premium-workflow-grid {
+  background: transparent !important;
+}
+
+
+/* =========================================================
+   EACH CARD — WHITE + VERY LIGHT GREEN
+========================================================= */
+
+.premium-stage-card {
+  background:
+    linear-gradient(
+      135deg,
+      #ffffff 0%,
+      #ffffff 58%,
+      #f1faf4 100%
+    ) !important;
+
+  border-color: #dceee2 !important;
+}
+
+
+/* =========================================================
+   CARD PREVIEW
+========================================================= */
+
+.premium-card-window {
+  background:
+    linear-gradient(
+      145deg,
+      #ffffff 0%,
+      #f7fcf9 55%,
+      #eaf8ef 100%
+    ) !important;
+
+  border-color: #dceee2 !important;
+}
+
+
+/* =========================================================
+   INNER ROWS
+========================================================= */
+
+.premium-card-row {
+  background:
+    linear-gradient(
+      90deg,
+      #ffffff 0%,
+      #fbfefc 70%,
+      #f1faf4 100%
+    ) !important;
+
+  border-color: #e1eee5 !important;
+}
+
+
+/* =========================================================
+   GREEN SUMMARY
+========================================================= */
+
+.premium-pipeline-summary {
+  background:
+    linear-gradient(
+      135deg,
+      #f1faf4 0%,
+      #e1f5e8 100%
+    ) !important;
+}
+
+
+/* =========================================================
+   ICON BOXES
+========================================================= */
+
+.premium-row-icon {
+  background:
+    linear-gradient(
+      135deg,
+      #eaf8ef 0%,
+      #d8f2e1 100%
+    ) !important;
+}
+
+
+/* =========================================================
+   APPROVE BUTTON
+========================================================= */
+
+.premium-approve {
+  background:
+    linear-gradient(
+      90deg,
+      #16a34a 0%,
+      #0b873f 100%
+    ) !important;
+}
+
+
+/* =========================================================
+   FEATURE LINES
+========================================================= */
+
+.premium-feature {
+  border-bottom-color: #dfece3 !important;
+}
+
+
+/* =========================================================
+   QUOTE
+========================================================= */
+
+.premium-quote {
+  color: #64756b;
+}
+
+
+/* =========================================================
+   WORKFLOW TOP LABEL
+========================================================= */
+
+.premium-card-topline {
+  color: #08783d;
+}
+
+
+/* =========================================================
+   GREEN TEXT
+========================================================= */
+
+.premium-copy-kicker,
+.premium-feature-number,
+.premium-row-check {
+  color: #16a34a !important;
+}
+
+
+/* =========================================================
+   MOBILE SAME GRADIENT
+========================================================= */
+
+@media (max-width: 768px) {
+
+  .premium-workflow {
+    background:
+      linear-gradient(
+        180deg,
+        #ffffff 0%,
+        #f2faf5 50%,
+        #ffffff 100%
+      ) !important;
+  }
+
+  .premium-stage-card {
+    background:
+      linear-gradient(
+        145deg,
+        #ffffff 0%,
+        #f4fbf6 100%
+      ) !important;
+  }
+}
+/* =========================================================
+   PREMIUM WHITE + GREEN GRADIENT
+========================================================= */
+
+/* H1 — EXACT 50px */
+.work-page h1,
+.work-hero h1,
+.work-hero-title {
+  font-size: 50px !important;
+  line-height: 1.05;
+  font-weight: 800;
+
+  background: linear-gradient(
+    90deg,
+    #08783d 0%,
+    #16a34a 42%,
+    #ffffff 100%
+  );
+
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+
+  color: transparent;
+}
+
+
+/* =========================================================
+   WORKFLOW BACKGROUND
+========================================================= */
+
+.premium-workflow {
+  background: linear-gradient(
+    180deg,
+    #ffffff 0%,
+    #f7fcf9 35%,
+    #eaf8ef 65%,
+    #ffffff 100%
+  ) !important;
+}
+
+
+/* =========================================================
+   PREMIUM CARDS
+========================================================= */
+
+.premium-stage-card {
+  position: relative;
+
+  background: linear-gradient(
+    135deg,
+    #ffffff 0%,
+    #ffffff 55%,
+    #f0faf4 100%
+  ) !important;
+
+  border: 1px solid rgba(22, 163, 74, 0.22) !important;
+
+  box-shadow:
+    0 8px 25px rgba(22, 163, 74, 0.06);
+}
+
+
+/* =========================================================
+   SHINING / LIGHT BORDER
+========================================================= */
+
+.premium-stage-card::before {
+  content: "";
+
+  position: absolute;
+
+  inset: 0;
+
+  padding: 1px;
+
+  border-radius: 26px;
+
+  background: linear-gradient(
+    135deg,
+    rgba(22, 163, 74, 0.55),
+    rgba(255, 255, 255, 0.95),
+    rgba(22, 163, 74, 0.20),
+    rgba(255, 255, 255, 0.95)
+  );
+
+  -webkit-mask:
+    linear-gradient(#fff 0 0) content-box,
+    linear-gradient(#fff 0 0);
+
+  -webkit-mask-composite: xor;
+
+  mask-composite: exclude;
+
+  pointer-events: none;
+}
+
+
+/* =========================================================
+   INNER PREVIEW
+========================================================= */
+
+.premium-card-window {
+  background: linear-gradient(
+    145deg,
+    #ffffff 0%,
+    #f8fcf9 60%,
+    #e9f8ee 100%
+  ) !important;
+
+  border: 1px solid rgba(22, 163, 74, 0.18) !important;
+}
+
+
+/* =========================================================
+   INNER ROWS
+========================================================= */
+
+.premium-card-row {
+  background: linear-gradient(
+    90deg,
+    #ffffff 0%,
+    #ffffff 65%,
+    #f1faf4 100%
+  ) !important;
+
+  border: 1px solid rgba(22, 163, 74, 0.13) !important;
+}
+
+
+/* =========================================================
+   GREEN ICON BOX
+========================================================= */
+
+.premium-row-icon {
+  background: linear-gradient(
+    135deg,
+    #edfaf1,
+    #d8f2e2
+  ) !important;
+
+  border: 1px solid rgba(22, 163, 74, 0.12);
+}
+
+
+/* =========================================================
+   PIPELINE BOX
+========================================================= */
+
+.premium-pipeline-summary {
+  background: linear-gradient(
+    135deg,
+    #f0faf3,
+    #dcf4e5
+  ) !important;
+
+  border: 1px solid rgba(22, 163, 74, 0.14);
+}
+
+
+/* =========================================================
+   APPROVE BUTTON
+========================================================= */
+
+.premium-approve {
+  background: linear-gradient(
+    90deg,
+    #08783d,
+    #16a34a
+  ) !important;
+}
+
+
+/* =========================================================
+   KICKER / NUMBERS
+========================================================= */
+
+.premium-copy-kicker,
+.premium-feature-number,
+.premium-row-check {
+  color: #16a34a !important;
+}
+
+
+/* =========================================================
+   MOBILE H1
+========================================================= */
+
+@media (max-width: 768px) {
+
+  .work-page h1,
+  .work-hero h1,
+  .work-hero-title {
+    font-size: 50px !important;
+  }
+
+  .premium-stage-card::before {
+    border-radius: 20px;
+  }
+}
+
+
+/* =========================================================
+   SMALL MOBILE
+========================================================= */
+
+@media (max-width: 480px) {
+
+  .work-page h1,
+  .work-hero h1,
+  .work-hero-title {
+    font-size: 50px !important;
+  }
+
+  .premium-stage-card::before {
+    border-radius: 18px;
+  }
+}
