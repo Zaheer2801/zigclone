@@ -1,5 +1,6 @@
 import React, { useEffect, useState } from "react";
 import "./AboutPage.css";
+import { Link } from "react-router-dom";
 
 const storySlides = [
   {
@@ -802,12 +803,13 @@ const AboutPage = () => {
 
       </h2>
 
-
+     <Link to="/demo">
       <button className="hiring-button">
 
         Explore open positions
 
       </button>
+      </Link>
 
     </div>
 

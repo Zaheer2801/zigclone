@@ -1,6 +1,7 @@
 import React from "react";
 import "./Blog.css";
 import Logo from "../assets/logo.png";
+import { Link } from "react-router-dom";
 
 const posts = [
   {
@@ -232,13 +233,14 @@ const Blog = () => {
           </p>
 
           <div className="blog-cta-buttons">
-
+           <Link to="/demo">
             <button
               type="button"
               className="cta-primary"
             >
               Book a Meeting
             </button>
+            </Link>
 
             <button
               type="button"

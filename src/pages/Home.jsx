@@ -1,5 +1,6 @@
 import React, { useEffect, useRef, useState } from "react";
 import "./Home.css";
+import { Link } from "react-router-dom";
 const Home = () => {
   const executionRef = useRef(null);
   const trustedRef = useRef(null);
@@ -435,11 +436,15 @@ const Home = () => {
           </p>
           <div className="hero-buttons">
             <button className="hero-primary">
+              <Link to="/demo">
               Start Now
+              </Link>
             </button>
+            <Link to="/demo">
             <button className="hero-secondary">
               Book a demo for a Team
             </button>
+            </Link>
           </div>
         </div>
         <div className="hero-visual">
@@ -896,7 +901,7 @@ const Home = () => {
               <div className="mobile-phone">
                 <div className="mobile-notch"></div>
                 <div className="mobile-logo">
-                  Z
+                  
                 </div>
                 <strong>
                   Work continues
@@ -928,7 +933,7 @@ const Home = () => {
               <div className="working-orbit orbit-middle"></div>
               <div className="working-orbit orbit-inner"></div>
               <div className="working-center">
-                <span>Z</span>
+                
               </div>
               {/* 12 AM */}
               <div className="time time-top">
@@ -1209,20 +1214,7 @@ const Home = () => {
               <br className="impact6-desktop-break" />
               stops guessing. The number starts moving.
             </p>
-            <div className="impact6-intro-actions">
-              <a
-                href="#start"
-                className="impact6-intro-btn impact6-intro-btn-primary"
-              >
-                Start Now
-              </a>
-              <a
-                href="#demo"
-                className="impact6-intro-btn impact6-intro-btn-secondary"
-              >
-                Book a demo for a Team
-              </a>
-            </div>
+           
           </div>
           <div className="impact6-animation">
           {/* SVG CONNECTOR SYSTEM */}
@@ -1440,8 +1432,10 @@ const Home = () => {
               <article className="workflow8-cta">
                 <h3>Start today. Because in 6 months, today is what<br className="workflow8-desktop-break" /> you'll wish you'd done.</h3>
                 <div className="workflow8-cta-actions">
-                  <button className="workflow8-start">Start Now</button>
-                  <button className="workflow8-demo">Book a demo for a Team</button>
+                  <Link to="/demo">
+                  <button className="workflow8-start">Start Now</button></Link>
+                  <Link to="/demo"><button className="workflow8-demo">Book a demo for a Team</button></Link>
+                
                 </div>
               </article>
             </div>
@@ -1671,13 +1665,16 @@ const Home = () => {
           </p>
 
           <div className="final-cta11-actions">
+            <Link to="/demo">
             <button type="button" className="final-cta11-primary">
               Start Now
             </button>
-
+            </Link>
+            <Link to="/demo">
             <button type="button" className="final-cta11-secondary">
               Book a demo for a Team
             </button>
+            </Link>
           </div>
         </div>
       </section>

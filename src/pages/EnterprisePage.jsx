@@ -1,5 +1,6 @@
 import React, { useEffect, useRef, useState } from "react";
 import "./EnterprisePage.css";
+import { Link } from "react-router-dom";
 
 const EnterprisePage = () => {
   const deploymentRef = useRef(null);
@@ -55,10 +56,11 @@ const EnterprisePage = () => {
               business foundation that powers AI across your revenue
               organization.
             </p>
-
+            <Link to="/demo">
             <button className="red-button">
               Schedule a Consultation
             </button>
+            </Link>
 
           </div>
 
@@ -401,9 +403,7 @@ const EnterprisePage = () => {
               before expanding AI across your organization.
             </p>
 
-            <button className="small-red-button">
-              Schedule a Consultation
-            </button>
+            
 
           </div>
 
@@ -855,10 +855,11 @@ const EnterprisePage = () => {
             Connect your revenue data, workflows, and AI agents
             on a shared foundation.
           </p>
-
+         <Link to="/demo">
           <button className="red-button">
             Schedule a Consultation
           </button>
+          </Link>
 
         </div>
 

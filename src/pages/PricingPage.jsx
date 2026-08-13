@@ -1,5 +1,6 @@
 import React, { useState } from "react";
 import "./PricingPage.css";
+import { Link } from "react-router-dom";
 
 const PricingPage = () => {
   const [openFaq, setOpenFaq] = useState(0);
@@ -671,13 +672,14 @@ const PricingPage = () => {
             Connect your revenue data, workflows,
             and AI agents on a shared foundation.
           </p>
-
+          <Link to="/demo">
           <button
             type="button"
             className="final-button"
           >
             Schedule a Consultation
           </button>
+          </Link>
 
         </div>
 
