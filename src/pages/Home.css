@@ -2322,7 +2322,12 @@ button {
   width: 100%;
   height: 430vh;
   overflow: visible;
-  background: #f1f8f5;
+  background:
+    linear-gradient(
+      135deg,
+      #f1f8f5 0%,
+      rgba(241, 248, 245, calc(0.9 + var(--impact-merge) * 0.1)) 100%
+    );
 }
 .impact-sticky {
   position: -webkit-sticky;
@@ -2394,7 +2399,9 @@ button {
   text-align: center;
   z-index: 10;
   transform-origin: center center;
-  will-change: transform, opacity;
+  will-change: transform, opacity, box-shadow;
+  transition: box-shadow 0.3s ease;
+  box-shadow: 0 0 0 rgba(12, 168, 120, calc(var(--impact-merge) * 0.2));
 }
 /* TOP LEFT */
 .impact-stat-1 {
@@ -2457,12 +2464,17 @@ button {
   line-height: 1;
   font-weight: 500;
   letter-spacing: -1.6px;
+  transition: all 0.3s ease;
+  text-shadow: 0 0 calc(var(--impact-merge) * 15px) rgba(12, 168, 120, calc(var(--impact-merge) * 0.3));
+  color: rgba(12, 168, 120, calc(0.6 + var(--impact-merge) * 0.4));
 }
 .impact-stat-text {
   margin-top: 12px;
   color: #64716d;
   font-size: 10px;
   line-height: 1.5;
+  transition: color 0.3s ease, opacity 0.3s ease;
+  opacity: calc(1 - var(--impact-merge) * 0.3);
 }
 .impact-merge-circle {
   position: absolute;
@@ -2499,7 +2511,10 @@ button {
         var(--impact-green) * 1.05
       )
     );
-  will-change: transform, opacity;
+  will-change: transform, opacity, box-shadow;
+  box-shadow:
+    0 0 0 calc(var(--impact-green) * 20px) rgba(12, 168, 120, calc(var(--impact-green) * 0.15)),
+    0 0 30px rgba(12, 168, 120, calc(var(--impact-green) * 0.25));
 }
 /* GREEN FILL IS HANDLED DIRECTLY BY
    .impact-merge-circle background above.
@@ -2525,8 +2540,12 @@ button {
         16px -
         var(--impact-text) * 16px
       )
-    );
+    )
+    scale(calc(0.95 + var(--impact-text) * 0.05));
   will-change: opacity, transform;
+  transition: text-shadow 0.3s ease;
+  text-shadow:
+    0 0 calc(var(--impact-text) * 20px) rgba(12, 168, 120, calc(var(--impact-text) * 0.4));
 }
 .impact-visual::after {
   content: "";
@@ -2554,6 +2573,8 @@ button {
     );
   z-index: 25;
   pointer-events: none;
+  will-change: box-shadow;
+  box-shadow: 0 0 0 calc(var(--impact-merge) * 15px) rgba(12, 168, 120, calc(var(--impact-merge) * 0.08));
 }
 @media (min-width: 1500px) {
   .impact-stat,
@@ -2789,6 +2810,41 @@ button {
     font-size: 8px;
   }
 }
+
+/* ENHANCED IMPACT ANIMATIONS */
+@keyframes impactPulse {
+  0%, 100% {
+    box-shadow: 0 0 0 0 rgba(12, 168, 120, 0.7);
+  }
+  50% {
+    box-shadow: 0 0 0 10px rgba(12, 168, 120, 0);
+  }
+}
+
+@keyframes impactGlow {
+  0% {
+    text-shadow: 0 0 0 rgba(12, 168, 120, 0);
+  }
+  50% {
+    text-shadow: 0 0 15px rgba(12, 168, 120, 0.5);
+  }
+  100% {
+    text-shadow: 0 0 0 rgba(12, 168, 120, 0);
+  }
+}
+
+.impact-merge-circle {
+  animation:
+    impactPulse
+    2s
+    ease-out
+    forwards;
+  animation-play-state: paused;
+}
+
+.impact-merge-circle.is-active {
+  animation-play-state: running;
+}
 .impact6-section {
   --impact6-circle: 0;
   --impact6-center: 0;
@@ -2988,17 +3044,21 @@ button {
   left: calc(50% - min(17.5vw, 300px));
   border:
     1px solid
-    rgba(18, 181, 130, .72);
+    rgba(18, 181, 130, calc(.72 + var(--impact6-circle) * 0.2));
   box-shadow:
-    inset 0 0 80px rgba(18, 181, 130, .015);
+    inset 0 0 80px rgba(18, 181, 130, .015),
+    0 0 calc(var(--impact6-circle) * 40px) rgba(18, 181, 130, calc(var(--impact6-circle) * 0.3));
+  transition: all 0.3s ease;
 }
 .impact6-circle-right {
   left: 50%;
   border:
     1px solid
-    rgba(158, 190, 214, .72);
+    rgba(158, 190, 214, calc(.72 + var(--impact6-circle) * 0.2));
   box-shadow:
-    inset 0 0 80px rgba(158, 190, 214, .015);
+    inset 0 0 80px rgba(158, 190, 214, .015),
+    0 0 calc(var(--impact6-circle) * 40px) rgba(158, 190, 214, calc(var(--impact6-circle) * 0.3));
+  transition: all 0.3s ease;
 }
 .impact6-circle-content {
   position: absolute;
@@ -3022,9 +3082,13 @@ button {
         22px -
         var(--impact6-center) * 22px
       )
-    );
+    )
+    scale(calc(0.95 + var(--impact6-center) * 0.05));
   opacity: var(--impact6-center);
-  will-change: transform, opacity;
+  will-change: transform, opacity, text-shadow;
+  text-shadow:
+    0 0 calc(var(--impact6-center) * 20px) rgba(18, 181, 130, calc(var(--impact6-center) * 0.3));
+  transition: text-shadow 0.3s ease;
 }
 .impact6-circle-content span {
   display: block;

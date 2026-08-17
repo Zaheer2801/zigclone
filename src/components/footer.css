@@ -298,27 +298,22 @@
 }
 
 
-.peppermint {
-  display: flex;
-
-  align-items: center;
-
-  gap: 8px;
-
+.designer-link {
   color: #9ce0d0;
 
-  font-size: 22px;
+  font-size: 16px;
 
-  font-weight: 500;
+  font-weight: 600;
+
+  text-decoration: none;
+
+  transition: opacity 0.2s ease, color 0.2s ease;
 }
 
+.designer-link:hover {
+  opacity: 0.85;
 
-.peppermint-mark {
-  font-size: 25px;
-
-  color: #9ce0d0;
-
-  transform: rotate(45deg);
+  color: #ffffff;
 }
 
 

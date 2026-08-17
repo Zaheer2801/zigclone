@@ -1,4 +1,5 @@
 import React from "react";
+import { Link } from "react-router-dom";
 import "./footer.css";
 
 const Footer = () => {
@@ -11,7 +12,7 @@ const Footer = () => {
           <div className="footer-logo">OCAS</div>
 
           <p className="copyright">
-            © 2026 OCAS. All rights reserved
+            © OCAS 2022 - All rights reserved
           </p>
         </div>
 
@@ -19,14 +20,16 @@ const Footer = () => {
         <div className="footer-links">
 
           <div className="footer-column">
-            <a href="#how-it-works">How It Works</a>
-            <a href="#enterprise">Enterprise</a>
-            <a href="#pricing">Pricing</a>
+            <Link to="/how-it-works">How It Works</Link>
+            <Link to="/services">Services</Link>
+            <Link to="/solutions">Solutions</Link>
+            <Link to="/industries">Industries</Link>
+            <Link to="/enterprise">Enterprise</Link>
           </div>
 
           <div className="footer-column">
-            <a href="#about">About OCAS</a>
-            <a href="#blog">Blog</a>
+            <Link to="/about">About OCAS</Link>
+            <Link to="/blog">Blog</Link>
           </div>
 
           <div className="footer-column">
@@ -68,11 +71,9 @@ const Footer = () => {
 
           <div className="designer">
             <span>Website designed by</span>
-
-            <div className="peppermint">
-              <span className="peppermint-mark">◢</span>
-              <span>Peppermint</span>
-            </div>
+            <a href="https://waylle.com" target="_blank" rel="noopener noreferrer" className="designer-link">
+              waylle.com
+            </a>
           </div>
 
         </div>

@@ -171,19 +171,36 @@ const Navbar = () => {
 
 
           <Link
+            to="/services"
+            onClick={closeMenu}
+          >
+            Services
+          </Link>
+
+
+          <Link
+            to="/solutions"
+            onClick={closeMenu}
+          >
+            Solutions
+          </Link>
+
+
+          <Link
+            to="/industries"
+            onClick={closeMenu}
+          >
+            Industries
+          </Link>
+
+
+          <Link
             to="/enterprise"
             onClick={closeMenu}
           >
             Enterprise
           </Link>
 
-
-          <Link
-            to="/pricing"
-            onClick={closeMenu}
-          >
-            Pricing
-          </Link>
 
 
           <Link
@@ -269,19 +286,36 @@ const Navbar = () => {
 
 
           <Link
+            to="/services"
+            onClick={closeMenu}
+          >
+            Services
+          </Link>
+
+
+          <Link
+            to="/solutions"
+            onClick={closeMenu}
+          >
+            Solutions
+          </Link>
+
+
+          <Link
+            to="/industries"
+            onClick={closeMenu}
+          >
+            Industries
+          </Link>
+
+
+          <Link
             to="/enterprise"
             onClick={closeMenu}
           >
             Enterprise
           </Link>
 
-
-          <Link
-            to="/pricing"
-            onClick={closeMenu}
-          >
-            Pricing
-          </Link>
 
 
           <Link

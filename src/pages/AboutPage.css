@@ -3941,6 +3941,162 @@ body {
 
 
 /* ============================================================
+   COMPANY INFO SECTION
+============================================================ */
+
+.company-info-section {
+  width: 100%;
+  padding: 80px 4.7vw;
+  background: linear-gradient(135deg, #f1f7f5 0%, #f4f8f7 100%);
+}
+
+.info-container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.info-section-title {
+  font-size: 42px;
+  font-weight: 600;
+  text-align: center;
+  margin-bottom: 60px;
+  color: #15171a;
+}
+
+.info-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 40px;
+}
+
+.info-card {
+  padding: 40px;
+  background: white;
+  border-radius: 12px;
+  border: 1px solid rgba(76, 111, 102, 0.1);
+  text-align: center;
+  transition: all 0.3s ease;
+}
+
+.info-card:hover {
+  transform: translateY(-4px);
+  border-color: #08906c;
+  box-shadow: 0 12px 24px rgba(8, 144, 108, 0.1);
+}
+
+.info-card h3 {
+  font-size: 16px;
+  font-weight: 600;
+  color: #08906c;
+  margin-bottom: 12px;
+}
+
+.info-value {
+  font-size: 28px;
+  font-weight: 700;
+  color: #15171a;
+  margin: 12px 0;
+}
+
+.info-desc {
+  font-size: 14px;
+  color: #68746f;
+  line-height: 1.6;
+  margin: 0;
+}
+
+
+/* ============================================================
+   LOCATIONS SECTION
+============================================================ */
+
+.locations-section {
+  width: 100%;
+  padding: 80px 4.7vw;
+  background: white;
+}
+
+.locations-container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.locations-title {
+  font-size: 42px;
+  font-weight: 600;
+  text-align: center;
+  margin-bottom: 60px;
+  color: #15171a;
+}
+
+.locations-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 40px;
+}
+
+.location-card {
+  padding: 40px;
+  background: linear-gradient(135deg, #f7faf9 0%, #edf6f3 100%);
+  border: 1px solid rgba(76, 111, 102, 0.15);
+  border-radius: 12px;
+  transition: all 0.3s ease;
+}
+
+.location-card:hover {
+  border-color: #08906c;
+  transform: translateY(-4px);
+  box-shadow: 0 12px 32px rgba(8, 144, 108, 0.12);
+}
+
+.location-card h3 {
+  font-size: 22px;
+  font-weight: 700;
+  color: #08906c;
+  margin: 0 0 20px 0;
+}
+
+.location-address {
+  font-size: 14px;
+  color: #68746f;
+  line-height: 1.8;
+  margin: 0 0 24px 0;
+  font-style: normal;
+}
+
+.location-badge {
+  display: inline-block;
+  background: #08906c;
+  color: white;
+  padding: 8px 16px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+
+/* ============================================================
+   TEAM CARD BIO
+============================================================ */
+
+.team-bio {
+  font-size: 13px;
+  color: #68746f;
+  margin-top: 8px;
+  line-height: 1.5;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.team-role {
+  color: #08906c;
+  font-weight: 600;
+}
+
+
+/* ============================================================
    REDUCED MOTION
 ============================================================ */
 
